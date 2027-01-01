@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T03:26:57Z",
+  "generated_at": "2027-01-01T20:39:35Z",
   "source_note": "Bill data from OpenStates via govbot. STC priority list auto-synced from chihacknight/govbot. Updated twice daily (8am & 6pm CT).",
-  "session_status": "recess",
-  "session_message": "Legislature is in winter recess. Spring session begins in January.",
+  "session_status": "active",
+  "session_message": "Spring session is active (Jan–May). Legislators are in Springfield — your witness slip matters now!",
   "bills": []
 }
